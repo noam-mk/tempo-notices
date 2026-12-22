@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Politique de confidentialité · Tempo</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#19192b;--blue:#393ab8;--rule:#e4e6ee}
+body{margin:0;color:var(--ink);background:#fff;font:1.04rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:var(--ink);color:#fff}
+.inner,main,footer{max-width:48rem;margin:auto;padding-inline:clamp(1.2rem,4vw,2.4rem)}
+.inner{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;padding-block:1.25rem}
+.word{font-size:1.8rem;line-height:1;font-weight:840;letter-spacing:-.08em;color:#d9fe70}
+nav{display:flex;gap:1.25rem;font-size:.95rem}
+a{color:var(--blue);text-decoration-thickness:.09em;text-underline-offset:.2em}
+nav a{color:#e1e2f2;text-decoration:none;padding-block:.3rem}
+a[aria-current]{color:#fff;box-shadow:inset 0 -2px #d9fe70}
+a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #e58315;outline-offset:4px}
+main{padding-block:clamp(2rem,6vw,4rem) 2rem}
+.meta{color:var(--blue);font-size:.92rem;font-weight:650;margin:0 0 .85rem}
+h1,h2{line-height:1.12;text-wrap:balance}h1{font-size:clamp(2.1rem,6vw,3.55rem);letter-spacing:-.05em;margin:0}
+.lead{font-size:clamp(1.1rem,3vw,1.26rem);line-height:1.48;border-bottom:1px solid var(--rule);padding-bottom:1.65rem;margin:1.2rem 0 0}
+h2{font-size:1.33rem;letter-spacing:-.023em;margin:1.9rem 0 .6rem}
+p{margin:.65rem 0;color:#36394e}strong{color:var(--ink)}
+footer{padding-bottom:2.5rem;font-size:.94rem}footer p{border-top:1px solid var(--rule);padding-top:1.5rem;margin-top:0}
+@media(max-width:27rem){.inner{display:grid;gap:1.1rem}nav{gap:1rem}}
+@media print{header,footer{display:none}h2{break-after:avoid}p{orphans:3;widows:3}}
+</style>
+</head>
+<body>
+<header><div class="inner"><span class="word">tempo</span>
+<nav aria-label="Notices"><a href="./" aria-current="page">Confidentialité</a><a href="conditions.html">Conditions</a></nav></div></header>
+<main>
+<p class="meta">Tempo 3 pour Mac &nbsp;·&nbsp; <time datetime="2026-12-23">23 décembre 2026</time></p>
+<h1>Politique de confidentialité</h1>
+<p class="lead">Tempo aide la personne qui l’a configuré à suivre son budget sur son Mac. La consultation bancaire est facultative et limitée à ses propres comptes.</p>
+<h2>Quelles données Tempo utilise-t-il ?</h2>
+<p>Le journal regroupe les revenus, les dépenses, les catégories, les objectifs d’épargne et les placements. Ces informations servent à calculer le budget disponible, à suivre son évolution et à établir des estimations.</p>
+<p>La saisie manuelle et la lecture de relevés CSV ou de justificatifs d’achat PDF se font sur le Mac. Les documents originaux restent à l’emplacement choisi lors du téléchargement.</p>
+<h2>Accès bancaire en lecture seule</h2>
+<p>Après autorisation explicite, la banque transmet les données du compte choisi à Tempo via Enable Banking. L’authentification se déroule auprès de la banque. Tempo ne demande aucun mot de passe bancaire ni code de validation.</p>
+<p>Tempo consulte le solde et les opérations comptabilisées en euros. Il utilise les dates, montants, sens des mouvements, libellés, noms de commerçants et empreintes de références pour classer les opérations et repérer les doublons. Il conserve aussi la date de synchronisation.</p>
+<h2>Stockage et suppression</h2>
+<p>Le journal et sa version précédente sont enregistrés <strong>en clair sur le Mac</strong>. La clé privée utilisée par Tempo et les informations de session sont conservées dans le Trousseau après validation. Les exports du budget excluent ces accès, mais contiennent des données financières.</p>
+<p>Les données restent sur le Mac jusqu’à leur suppression. Pour tout effacer, déconnectez le compte, quittez Tempo et supprimez les journaux locaux, y compris ceux des anciennes versions. Gérez séparément les fichiers importés, les exports, les sauvegardes et la clé téléchargée.</p>
+<h2>Comment retirer l’accès ?</h2>
+<p>Dans <strong>Banque</strong>, choisissez <strong>Déconnecter</strong> pour demander la révocation de la session et supprimer l’accès du Trousseau. La mise en pause suspend les mises à jour automatiques. <strong>Oublier localement</strong> retire uniquement les accès du Mac.</p>
+<p>Vous pouvez vérifier et retirer les autorisations dans <a href="https://enablebanking.com/data-sharing-consents/">l’espace de gestion des consentements Enable Banking</a>. Les opérations déjà importées restent dans le journal. Le contact pour les questions de confidentialité figure dans cet espace.</p>
+<h2>Assistant et cours de marché</h2>
+<p>L’assistant effectue ses calculs sur le Mac. Si le modèle local d’Apple est disponible, il peut utiliser la question et une synthèse du budget pour expliquer les résultats sur l’appareil.</p>
+<p>Pour actualiser un cours, Tempo transmet le symbole public du titre à Yahoo Finance. Ce service reçoit les informations réseau de la requête, dont l’adresse IP. Tempo ne lui communique ni le journal ni le nombre de parts détenues.</p>
+<h2>Consultation de cette page</h2>
+<p>Ces deux notices sont statiques et n’ont aucun accès à Tempo. Elles n’intègrent ni formulaire ni outil d’analyse. L’hébergeur <a href="https://docs.github.com/fr/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> enregistre l’adresse IP des visiteurs à des fins de sécurité.</p>
+</main>
+<footer><p><a href="conditions.html">Consulter les conditions d’utilisation</a></p></footer>
+</body></html>
